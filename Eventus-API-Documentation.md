@@ -1,5 +1,3 @@
-## Eventus API Documentation
-
 ## Used Languages
 
 * Documentation: `Markdown`
